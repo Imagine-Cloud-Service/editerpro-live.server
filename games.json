@@ -1,0 +1,28 @@
+{
+  "games": [
+    {
+      "id": "dino-verse-runner",
+      "title": "Dino Verse Runner",
+      "description": "Dino-Verse Runner takes the authentic pixel-art Chrome Dino T-Rex and flying Pterodactyls you know and turns them into a full arcade experience—complete with live Multiplayer, multi-phase Event Boss Fights, Dino Achievements, and Unlockable Skins and Pets.",
+      "version": "1.0.2",
+      "cloudUrl": "https://editerpros.github.io/dino-verse.game/",
+      "thumbnail": "temp-games/dino/thumb.png"
+    },
+    {
+      "id": "soccer-27",
+      "title": "Soccer 27",
+      "description": "A fast-paced soccer game with unique mechanics and exciting gameplay.",
+      "version": "1.0.0",
+      "cloudUrl": "https://soccerbyediterpros.vercel.app/game/index.html",
+      "thumbnail": "https://soccerbyediterpros.vercel.app/game/assets/soccer-27-logo.png"
+    },
+    {
+      "id": "desk-pen-fight",
+      "title": "Desk Pen Fight 3D",
+      "description": "Classic Indian classroom desk duel game.",
+      "version": "1.0.0",
+      "cloudUrl": "https://deskpenfight3d.vercel.app/",
+      "thumbnail": "https://deskpenfight3d.vercel.app/logo.png"
+    }
+  ]
+}
