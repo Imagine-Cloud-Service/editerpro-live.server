@@ -23,6 +23,14 @@
       "version": "1.0.0",
       "cloudUrl": "https://deskpenfight3d.vercel.app/",
       "thumbnail": "https://deskpenfight3d.vercel.app/logo.png"
+    },
+    {
+      "id": "the-last-experiment",
+      "title": "The Last Experiment",
+      "description": "",
+      "version": "1.0.0",
+      "cloudUrl": "https://editerpros.github.io/the.last.experiment.web/",
+      "thumbnail": "https://editerpros.github.io/the.last.experiment.web/assets/cover-art.png"
     }
   ]
 }
